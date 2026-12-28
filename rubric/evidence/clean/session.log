@@ -1,0 +1,92 @@
+空目录，仅复制源码、原始输入与评测材料
+v22.22.3
+10.9.8
+$ npm ci
+
+added 3 packages in 185ms
+退出 0
+$ npx playwright install chromium
+退出 0
+$ npm run build
+
+> shift-days@1.0.0 build
+> node scripts/build.mjs
+
+已构建 dist/ · 静态相对路径 · 仅含组件源码、输入和本地资源
+退出 0
+$ npm test
+
+> shift-days@1.0.0 test
+> node ../rubric/tests/run.mjs
+
+Node 22.22.3 · Chromium 160.0.8195.19 · DPR 1 · 100% · zh-CN · darwin arm64
+wide 连续第 1 步 x=3 期望 1 实测 1 · shots/wide-default.png
+wide 连续第 2 步 x=11 期望 3 实测 3 · shots/wide-done.png
+wide 连续第 3 步 x=3 期望 1 实测 1 · shots/wide-default.png
+wide 连续第 3 步 x=3 期望 1 实测 1 · shots/wide-default.png
+compact 连续第 1 步 x=3 期望 1 实测 1 · shots/compact-default.png
+compact 连续第 2 步 x=11 期望 3 实测 3 · shots/compact-done.png
+compact 连续第 3 步 x=3 期望 1 实测 1 · shots/compact-reset-1.png
+compact 连续第 3 步 x=3 期望 1 实测 1 · shots/compact-reset-1.png
+wide 冷启动 1 x=3 期望 1 实测 1
+compact 冷启动 1 x=3 期望 1 实测 1
+wide 冷启动 2 x=11 期望 3 实测 3
+compact 冷启动 2 x=11 期望 3 实测 3
+wide 冷启动 3 x=3 期望 1 实测 1
+compact 冷启动 3 x=3 期望 1 实测 1
+2079 项 · .checks/test/report.json · 是
+退出 0
+$ npm run replay
+
+> shift-days@1.0.0 replay
+> node ../rubric/tests/run.mjs replay
+
+Node 22.22.3 · Chromium 160.0.8195.19 · DPR 1 · 100% · zh-CN · darwin arm64
+wide 连续第 1 步 x=3 期望 1 实测 1 · shots/wide-default.png
+wide 连续第 2 步 x=11 期望 3 实测 3 · shots/wide-done.png
+wide 连续第 3 步 x=3 期望 1 实测 1 · shots/wide-default.png
+wide 连续第 3 步 x=3 期望 1 实测 1 · shots/wide-default.png
+compact 连续第 1 步 x=3 期望 1 实测 1 · shots/compact-default.png
+compact 连续第 2 步 x=11 期望 3 实测 3 · shots/compact-done.png
+compact 连续第 3 步 x=3 期望 1 实测 1 · shots/compact-reset-1.png
+compact 连续第 3 步 x=3 期望 1 实测 1 · shots/compact-reset-1.png
+wide 冷启动 1 x=3 期望 1 实测 1
+compact 冷启动 1 x=3 期望 1 实测 1
+wide 冷启动 2 x=11 期望 3 实测 3
+compact 冷启动 2 x=11 期望 3 实测 3
+wide 冷启动 3 x=3 期望 1 实测 1
+compact 冷启动 3 x=3 期望 1 实测 1
+158 项 · .checks/replay/report.json · 是
+退出 0
+$ node ../rubric/tests/smoke.mjs
+Chromium 160.0.8195.19 · 100% · DPR 1
+PORT=0 npm run preview → http://127.0.0.1:59009/
+preview 1280×900 HTTP 200 · 行数 1→3→1 · 本地资源错误 0 · preview-wide.png
+preview 390×844 HTTP 200 · 行数 1→3→1 · 本地资源错误 0 · preview-compact.png
+PORT=0 npm run dev → http://127.0.0.1:59070/
+dev 1280×900 HTTP 200 · 行数 1→3→1 · 本地资源错误 0 · dev-wide.png
+dev 390×844 HTTP 200 · 行数 1→3→1 · 本地资源错误 0 · dev-compact.png
+退出 0
+$ npm run fault
+
+> shift-days@1.0.0 fault
+> node ../rubric/tests/run.mjs fault
+
+Node 22.22.3 · Chromium 160.0.8195.19 · DPR 1 · 100% · zh-CN · darwin arm64
+wide 连续第 1 步 x=3 期望 1 实测 1 · shots/wide-default.png
+首次不一致或执行失败 · wide-done 连续第 2 步 应用 11 天 · 原始高亮覆盖周行数 期望 3 实测 1 → 否
+12 项 · .checks/fault/report.json · 否
+退出 1，符合预期
+$ node ../rubric/tests/run.mjs paint-fault
+Node 22.22.3 · Chromium 160.0.8195.19 · DPR 1 · 100% · zh-CN · darwin arm64
+wide 连续第 1 步 x=3 期望 1 实测 1 · shots/wide-default.png
+首次不一致或执行失败 · wide-done 连续第 2 步 应用 11 天 · 画面高亮行数 期望 3 实测 1 → 否
+14 项 · .checks/paint-fault/report.json · 否
+退出 1，符合预期
+移走 heat/compact-done.png 后执行 npm test
+
+> shift-days@1.0.0 test
+> node ../rubric/tests/run.mjs
+
+缺失或损坏证据 heat/compact-done.png
+退出 1，缺证已拒绝，恢复原文件

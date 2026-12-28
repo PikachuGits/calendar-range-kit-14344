@@ -1,0 +1,19 @@
+:root {
+  --canvas: #f4f6fa;
+  --paper: #ffffff;
+  --ink: #192441;
+  --body: #43506c;
+  --mute: #65728d;
+  --off: #bcc5d6;
+  --border: #dfe4ef;
+  --rule: #e9ecf3;
+  --blue: #404fee;
+  --hover: #303ed9;
+  --band: #e6eaff;
+  --onBand: #2e3bc7;
+  --tint: #f0f2ff;
+  --cover: #e3e7ff;
+  --bar: #e3e8f2;
+  --ring: #172352;
+  --error: #b22942;
+}

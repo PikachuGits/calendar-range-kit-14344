@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="900" viewBox="0 0 1280 900">
+<title>帧间 · 棚拍排期 / 组件状态 / 1280 × 900</title>
+<style>@import url("../assets/fonts.css");text{font-family:Frame,sans-serif} #measure{display:none} #measure:target{display:inline}</style>
+<defs><filter id="shadow" x="-10%" y="-10%" width="120%" height="125%"><feDropShadow dx="0" dy="4" stdDeviation="8" flood-color="#162858" flood-opacity=".04"/></filter></defs>
+<rect x="0" y="0" width="1280" height="900" rx="0" fill="#f4f6fa" />
+<text x="80" y="94" font-size="32" font-weight="750" fill="#192441" text-anchor="start" letter-spacing="0">帧间   /   日历连选器</text>
+<text x="80" y="143" font-size="20" font-weight="600" fill="#65728d" text-anchor="start" letter-spacing="0">交互状态</text>
+<rect x="80" y="180" width="1120" height="270" rx="16" fill="#ffffff" filter="url(#shadow)"/>
+<rect x="80.5" y="180.5" width="1119" height="269" rx="15.5" fill="none" stroke="#dfe4ef"/>
+<g id="day-0">
+<text x="180" y="244" font-size="16" font-weight="600" fill="#43506c" text-anchor="middle" letter-spacing="0">当月</text>
+<text x="180" y="324" font-size="18" font-weight="500" fill="#192441" text-anchor="middle" letter-spacing="0">1</text>
+<text x="180" y="400" font-size="14" font-weight="450" fill="#65728d" text-anchor="middle" letter-spacing="0">按下</text>
+</g>
+<g id="day-1">
+<text x="330" y="244" font-size="16" font-weight="600" fill="#43506c" text-anchor="middle" letter-spacing="0">焦点</text>
+<rect x="302" y="288" width="56" height="56" rx="16" fill="none" stroke="#172352" stroke-width="2"/>
+<text x="330" y="324" font-size="18" font-weight="500" fill="#192441" text-anchor="middle" letter-spacing="0">2</text>
+<text x="330" y="400" font-size="14" font-weight="450" fill="#65728d" text-anchor="middle" letter-spacing="0">方向键</text>
+</g>
+<g id="day-2">
+<text x="480" y="244" font-size="16" font-weight="600" fill="#43506c" text-anchor="middle" letter-spacing="0">起止日</text>
+<rect x="480" y="290" width="54" height="52" rx="0" fill="#e6eaff" />
+<rect x="454" y="290" width="52" height="52" rx="14" fill="#404fee" />
+<circle cx="480" cy="332" r="2" fill="#ffffff"/>
+<text x="480" y="321" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle" letter-spacing="0">3</text>
+<text x="480" y="400" font-size="14" font-weight="450" fill="#65728d" text-anchor="middle" letter-spacing="0">已选</text>
+</g>
+<g id="day-3">
+<text x="630" y="244" font-size="16" font-weight="600" fill="#43506c" text-anchor="middle" letter-spacing="0">区间内</text>
+<rect x="576" y="290" width="108" height="52" rx="0" fill="#e6eaff" />
+<text x="630" y="324" font-size="18" font-weight="700" fill="#2e3bc7" text-anchor="middle" letter-spacing="0">4</text>
+<text x="630" y="400" font-size="14" font-weight="450" fill="#65728d" text-anchor="middle" letter-spacing="0">已选</text>
+</g>
+<g id="day-4">
+<text x="780" y="244" font-size="16" font-weight="600" fill="#43506c" text-anchor="middle" letter-spacing="0">单天</text>
+<rect x="754" y="290" width="52" height="52" rx="14" fill="#404fee" />
+<circle cx="780" cy="332" r="2" fill="#ffffff"/>
+<text x="780" y="321" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle" letter-spacing="0">5</text>
+<text x="780" y="400" font-size="14" font-weight="450" fill="#65728d" text-anchor="middle" letter-spacing="0">已选</text>
+</g>
+<g id="day-5">
+<text x="930" y="244" font-size="16" font-weight="600" fill="#43506c" text-anchor="middle" letter-spacing="0">拖动预览</text>
+<rect x="930" y="290" width="54" height="52" rx="0" fill="#e6eaff" />
+<rect x="904" y="290" width="52" height="52" rx="14" fill="#404fee" />
+<circle cx="930" cy="332" r="2" fill="#ffffff"/>
+<rect x="901" y="287" width="58" height="58" rx="16" fill="none" stroke="#172352" stroke-dasharray="4 3" stroke-width="2"/>
+<text x="930" y="321" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle" letter-spacing="0">6</text>
+<text x="930" y="400" font-size="14" font-weight="450" fill="#65728d" text-anchor="middle" letter-spacing="0">松开确认</text>
+</g>
+<g id="day-6">
+<text x="1080" y="244" font-size="16" font-weight="600" fill="#43506c" text-anchor="middle" letter-spacing="0">上月</text>
+<text x="1080" y="324" font-size="18" font-weight="500" fill="#bcc5d6" text-anchor="middle" letter-spacing="0">27</text>
+<text x="1080" y="400" font-size="14" font-weight="450" fill="#65728d" text-anchor="middle" letter-spacing="0">不可选</text>
+</g>
+<rect x="80" y="480" width="1120" height="300" rx="16" fill="#ffffff" filter="url(#shadow)"/>
+<rect x="80.5" y="480.5" width="1119" height="299" rx="15.5" fill="none" stroke="#dfe4ef"/>
+<g id="editor-0">
+<text x="145" y="547" font-size="16" font-weight="600" fill="#43506c" text-anchor="start" letter-spacing="0">默认</text>
+<text x="145" y="602" font-size="15" font-weight="600" fill="#192441" text-anchor="start" letter-spacing="0">选区天数</text>
+<rect x="145" y="630" width="192" height="48" rx="10" fill="#ffffff" />
+<rect x="145.5" y="630.5" width="191" height="47" rx="9.5" fill="none" stroke="#dfe4ef"/>
+<g transform="translate(159.0 645.0) scale(0.75)" fill="none" stroke="#43506c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/></g>
+<g transform="translate(305.0 645.0) scale(0.75)" fill="none" stroke="#43506c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5v14"/></g>
+<text x="241" y="661" font-size="17" font-weight="650" fill="#192441" text-anchor="middle" letter-spacing="0">3</text>
+<rect x="349" y="630" width="104" height="48" rx="10" fill="#404fee" />
+<text x="401" y="660" font-size="15" font-weight="600" fill="#ffffff" text-anchor="middle" letter-spacing="0">应用</text>
+</g>
+<g id="editor-1">
+<text x="495" y="547" font-size="16" font-weight="600" fill="#43506c" text-anchor="start" letter-spacing="0">编辑</text>
+<text x="495" y="602" font-size="15" font-weight="600" fill="#192441" text-anchor="start" letter-spacing="0">选区天数</text>
+<rect x="495" y="630" width="192" height="48" rx="10" fill="#ffffff" />
+<rect x="495.5" y="630.5" width="191" height="47" rx="9.5" fill="none" stroke="#404fee"/>
+<g transform="translate(509.0 645.0) scale(0.75)" fill="none" stroke="#43506c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/></g>
+<g transform="translate(655.0 645.0) scale(0.75)" fill="none" stroke="#43506c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5v14"/></g>
+<text x="591" y="661" font-size="17" font-weight="650" fill="#192441" text-anchor="middle" letter-spacing="0">11</text>
+<rect x="539" y="631" width="104" height="46" rx="8" fill="none" stroke="#172352" stroke-width="2"/>
+<rect x="699" y="630" width="104" height="48" rx="10" fill="#404fee" />
+<text x="751" y="660" font-size="15" font-weight="600" fill="#ffffff" text-anchor="middle" letter-spacing="0">应用</text>
+</g>
+<g id="editor-2">
+<text x="845" y="547" font-size="16" font-weight="600" fill="#43506c" text-anchor="start" letter-spacing="0">错误</text>
+<text x="845" y="602" font-size="15" font-weight="600" fill="#192441" text-anchor="start" letter-spacing="0">选区天数</text>
+<rect x="845" y="630" width="192" height="48" rx="10" fill="#ffffff" />
+<rect x="845.5" y="630.5" width="191" height="47" rx="9.5" fill="none" stroke="#b22942"/>
+<g transform="translate(859.0 645.0) scale(0.75)" fill="none" stroke="#43506c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/></g>
+<g transform="translate(1005.0 645.0) scale(0.75)" fill="none" stroke="#43506c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5v14"/></g>
+<text x="941" y="661" font-size="17" font-weight="650" fill="#192441" text-anchor="middle" letter-spacing="0">0</text>
+<rect x="1049" y="630" width="104" height="48" rx="10" fill="#404fee" />
+<text x="1101" y="660" font-size="15" font-weight="600" fill="#ffffff" text-anchor="middle" letter-spacing="0">应用</text>
+<text x="845" y="708" font-size="13" font-weight="500" fill="#b22942" text-anchor="start" letter-spacing="0">x 请输入 1 – 31 的整数</text>
+</g>
+</svg>

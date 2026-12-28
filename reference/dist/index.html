@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f4f6fa">
+<title>帧间 · 棚拍排期</title>
+<link rel="icon" href="./assets/mark.svg">
+<link rel="stylesheet" href="./assets/fonts.css">
+<link rel="stylesheet" href="./palette.css">
+<link rel="stylesheet" href="./style.css">
+<script type="module" src="./app.js"></script>
+</head>
+<body>
+<header>
+  <div class="nav wrap">
+    <div class="brand"><img src="./assets/mark.svg" alt="" width="38" height="38">帧间<span>FRAMEPLAN</span></div>
+    <nav aria-label="页面">
+      <a href="./" data-view="main">排期工作台</a>
+      <a href="./?view=pair" data-view="pair">双棚对照</a>
+      <a href="./?view=lab" data-view="lab">组件示例</a>
+    </nav>
+    <button class="guide" aria-label="操作指南" aria-haspopup="dialog">
+      <svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#keys"/></svg><span>指南</span>
+    </button>
+  </div>
+</header>
+<main class="wrap">
+  <h1 class="sr">帧间排期工具</h1>
+  <div id="failure" role="alert" hidden></div>
+  <div id="boards"></div>
+</main>
+<dialog aria-labelledby="help-title">
+  <form method="dialog"><button aria-label="关闭指南" autofocus><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#close"/></svg></button></form>
+  <h2 id="help-title">操作指南</h2>
+  <p>本期固定在 2026 年 5 月，周一开周，首尾均计入。按住日期拖动，松开确认。单击选一天，拖出网格松开取消。</p>
+  <dl>
+   <dt>方向键</dt><dd>移动一天或一周，按住 Shift 连选</dd>
+   <dt>Home / End</dt><dd>本周首末日，加 Ctrl 跳到月初或月末</dd>
+   <dt>PgUp / PgDn</dt><dd>跳到月初或月末</dd>
+   <dt>回车 / 空格</dt><dd>开始预览，移动后再按一次提交</dd>
+   <dt>Esc</dt><dd>取消预览、撤销输入或关闭指南</dd>
+  </dl>
+  <p>从已选的较早一天起，输入天数并应用。加减可直接改期，重置仅恢复本棚。</p>
+</dialog>
+</body>
+</html>

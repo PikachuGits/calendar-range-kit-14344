@@ -1,0 +1,218 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="844" viewBox="0 0 390 844">
+<title>帧间 · 棚拍排期 / default / 390 × 844</title>
+<style>@import url("../assets/fonts.css");text{font-family:Frame,sans-serif} #measure{display:none} #measure:target{display:inline}</style>
+<defs><filter id="shadow" x="-10%" y="-10%" width="120%" height="125%"><feDropShadow dx="0" dy="4" stdDeviation="8" flood-color="#162858" flood-opacity=".04"/></filter></defs>
+<rect x="0" y="0" width="390" height="844" rx="0" fill="#f4f6fa" />
+<g id="navigation">
+<rect x="0" y="0" width="390" height="60" rx="0" fill="#ffffff" />
+<rect x="0" y="59" width="390" height="1" rx="0" fill="#dfe4ef" />
+<svg x="16" y="14.0" width="32" height="32" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40">
+ <rect x="1" y="1" width="38" height="38" rx="12" fill="#404fee"/>
+ <path fill="white" d="M8 24 15 10h6l-7 14zm8 0 7-14h9l-7 14zm-8 3h17v3H8z"/>
+</svg>
+
+<text x="55" y="38" font-size="18" font-weight="800" fill="#192441" text-anchor="start" letter-spacing="0">帧间</text>
+<text x="147" y="35" font-size="13" font-weight="650" fill="#404fee" text-anchor="middle" letter-spacing="0">排期工作台</text>
+<rect x="116" y="57" width="62" height="3" rx="1.5" fill="#404fee" />
+<text x="229" y="35" font-size="13" font-weight="500" fill="#43506c" text-anchor="middle" letter-spacing="0">双棚对照</text>
+<text x="304" y="35" font-size="13" font-weight="500" fill="#43506c" text-anchor="middle" letter-spacing="0">组件示例</text>
+<g transform="translate(352.0 20.0) scale(0.8333333333333334)" fill="none" stroke="#43506c" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="3"/><path d="M6 9h.1m4 0h.1m4 0h.1m4 0h.1M6 12h.1m4 0h.1m4 0h.1m4 0h.1M9 15h6"/></g>
+</g>
+<g id="toolbar">
+<text x="16" y="113" font-size="24" font-weight="750" fill="#192441" text-anchor="start" letter-spacing="0">棚拍排期</text>
+<rect x="122" y="91" width="46" height="24" rx="7" fill="#e6eaff" />
+<text x="145" y="108" font-size="13" font-weight="650" fill="#2e3bc7" text-anchor="middle" letter-spacing="0">A 棚</text>
+<rect x="192" y="84.0" width="78" height="38" rx="10" fill="#ffffff" />
+<rect x="192.5" y="84.5" width="77" height="37" rx="9.5" fill="none" stroke="#dfe4ef"/>
+<g transform="translate(207.0 95.0) scale(0.6666666666666666)" fill="none" stroke="#43506c" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10a8 8 0 1 1 .8 6M4 4v6h6"/></g>
+<text x="242.0" y="108" font-size="13" font-weight="600" fill="#43506c" text-anchor="middle" letter-spacing="0">重置</text>
+<rect x="278" y="84.0" width="96" height="38" rx="10" fill="#404fee" />
+<g transform="translate(286.0 95.0) scale(0.6666666666666666)" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="12" height="13" rx="2.5"/><path d="M15 5V4a1 1 0 0 0-1-1H6a2 2 0 0 0-2 2v10a1 1 0 0 0 1 1h.5"/></g>
+<text x="337.0" y="108" font-size="13" font-weight="600" fill="#ffffff" text-anchor="middle" letter-spacing="0">复制排期</text>
+</g>
+<g id="calendar">
+<rect x="16" y="146" width="358" height="362" rx="16" fill="#ffffff" filter="url(#shadow)"/>
+<rect x="16.5" y="146.5" width="357" height="361" rx="15.5" fill="none" stroke="#dfe4ef"/>
+<g transform="translate(34.0 167.0) scale(0.9166666666666666)" fill="none" stroke="#404fee" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="4"/><path d="M7 3v4m10-4v4M3 10h18m-13 4h2m4 0h2m-8 3h2"/></g>
+<text x="63" y="186" font-size="18" font-weight="700" fill="#192441" text-anchor="start" letter-spacing="0">2026 年 5 月</text>
+<rect x="239" y="172.0" width="12" height="12" rx="4" fill="#404fee" />
+<text x="256" y="183" font-size="12" font-weight="500" fill="#43506c" text-anchor="start" letter-spacing="0">起止日</text>
+<rect x="308" y="172.0" width="12" height="12" rx="4" fill="#e6eaff" />
+<text x="325" y="183" font-size="12" font-weight="500" fill="#43506c" text-anchor="start" letter-spacing="0">区间内</text>
+<g id="weekdays">
+<text x="51.0" y="226" font-size="13" font-weight="550" fill="#65728d" text-anchor="middle" letter-spacing="0">一</text>
+<text x="99.0" y="226" font-size="13" font-weight="550" fill="#65728d" text-anchor="middle" letter-spacing="0">二</text>
+<text x="147.0" y="226" font-size="13" font-weight="550" fill="#65728d" text-anchor="middle" letter-spacing="0">三</text>
+<text x="195.0" y="226" font-size="13" font-weight="550" fill="#65728d" text-anchor="middle" letter-spacing="0">四</text>
+<text x="243.0" y="226" font-size="13" font-weight="550" fill="#65728d" text-anchor="middle" letter-spacing="0">五</text>
+<text x="291.0" y="226" font-size="13" font-weight="550" fill="#404fee" text-anchor="middle" letter-spacing="0">六</text>
+<text x="339.0" y="226" font-size="13" font-weight="550" fill="#404fee" text-anchor="middle" letter-spacing="0">日</text>
+<rect x="27" y="241" width="336" height="1" rx="0" fill="#e9ecf3" />
+</g>
+<g id="week-1">
+<rect x="243.0" y="250.0" width="24.0" height="36" rx="0" fill="#e6eaff" />
+<rect x="267.0" y="250.0" width="48.0" height="36" rx="0" fill="#e6eaff" />
+<rect x="315.0" y="250.0" width="24.0" height="36" rx="0" fill="#e6eaff" />
+<text x="51.0" y="274" font-size="15" font-weight="500" fill="#bcc5d6" text-anchor="middle" letter-spacing="0">27</text>
+<text x="99.0" y="274" font-size="15" font-weight="500" fill="#bcc5d6" text-anchor="middle" letter-spacing="0">28</text>
+<text x="147.0" y="274" font-size="15" font-weight="500" fill="#bcc5d6" text-anchor="middle" letter-spacing="0">29</text>
+<text x="195.0" y="274" font-size="15" font-weight="500" fill="#bcc5d6" text-anchor="middle" letter-spacing="0">30</text>
+<rect x="225.0" y="250.0" width="36" height="36" rx="10" fill="#404fee" />
+<circle cx="243.0" cy="280" r="1.5" fill="#ffffff"/>
+<text x="243.0" y="272" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle" letter-spacing="0">1</text>
+<text x="291.0" y="274" font-size="15" font-weight="700" fill="#2e3bc7" text-anchor="middle" letter-spacing="0">2</text>
+<rect x="321.0" y="250.0" width="36" height="36" rx="10" fill="#404fee" />
+<circle cx="339.0" cy="280" r="1.5" fill="#ffffff"/>
+<text x="339.0" y="272" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle" letter-spacing="0">3</text>
+</g>
+<g id="week-2">
+<text x="51.0" y="317" font-size="15" font-weight="500" fill="#192441" text-anchor="middle" letter-spacing="0">4</text>
+<text x="99.0" y="317" font-size="15" font-weight="500" fill="#192441" text-anchor="middle" letter-spacing="0">5</text>
+<text x="147.0" y="317" font-size="15" font-weight="500" fill="#192441" text-anchor="middle" letter-spacing="0">6</text>
+<text x="195.0" y="317" font-size="15" font-weight="500" fill="#192441" text-anchor="middle" letter-spacing="0">7</text>
+<text x="243.0" y="317" font-size="15" font-weight="500" fill="#192441" text-anchor="middle" letter-spacing="0">8</text>
+<text x="291.0" y="317" font-size="15" font-weight="500" fill="#192441" text-anchor="middle" letter-spacing="0">9</text>
+<text x="339.0" y="317" font-size="15" font-weight="500" fill="#192441" text-anchor="middle" letter-spacing="0">10</text>
+</g>
+<g id="week-3">
+<text x="51.0" y="360" font-size="15" font-weight="500" fill="#192441" text-anchor="middle" letter-spacing="0">11</text>
+<text x="99.0" y="360" font-size="15" font-weight="500" fill="#192441" text-anchor="middle" letter-spacing="0">12</text>
+<text x="147.0" y="360" font-size="15" font-weight="500" fill="#192441" text-anchor="middle" letter-spacing="0">13</text>
+<text x="195.0" y="360" font-size="15" font-weight="500" fill="#192441" text-anchor="middle" letter-spacing="0">14</text>
+<text x="243.0" y="360" font-size="15" font-weight="500" fill="#192441" text-anchor="middle" letter-spacing="0">15</text>
+<text x="291.0" y="360" font-size="15" font-weight="500" fill="#192441" text-anchor="middle" letter-spacing="0">16</text>
+<text x="339.0" y="360" font-size="15" font-weight="500" fill="#192441" text-anchor="middle" letter-spacing="0">17</text>
+</g>
+<g id="week-4">
+<text x="51.0" y="403" font-size="15" font-weight="500" fill="#192441" text-anchor="middle" letter-spacing="0">18</text>
+<text x="99.0" y="403" font-size="15" font-weight="500" fill="#192441" text-anchor="middle" letter-spacing="0">19</text>
+<text x="147.0" y="403" font-size="15" font-weight="500" fill="#192441" text-anchor="middle" letter-spacing="0">20</text>
+<text x="195.0" y="403" font-size="15" font-weight="500" fill="#192441" text-anchor="middle" letter-spacing="0">21</text>
+<text x="243.0" y="403" font-size="15" font-weight="500" fill="#192441" text-anchor="middle" letter-spacing="0">22</text>
+<text x="291.0" y="403" font-size="15" font-weight="500" fill="#192441" text-anchor="middle" letter-spacing="0">23</text>
+<text x="339.0" y="403" font-size="15" font-weight="500" fill="#192441" text-anchor="middle" letter-spacing="0">24</text>
+</g>
+<g id="week-5">
+<text x="51.0" y="446" font-size="15" font-weight="500" fill="#192441" text-anchor="middle" letter-spacing="0">25</text>
+<text x="99.0" y="446" font-size="15" font-weight="500" fill="#192441" text-anchor="middle" letter-spacing="0">26</text>
+<text x="147.0" y="446" font-size="15" font-weight="500" fill="#192441" text-anchor="middle" letter-spacing="0">27</text>
+<text x="195.0" y="446" font-size="15" font-weight="500" fill="#192441" text-anchor="middle" letter-spacing="0">28</text>
+<text x="243.0" y="446" font-size="15" font-weight="500" fill="#192441" text-anchor="middle" letter-spacing="0">29</text>
+<text x="291.0" y="446" font-size="15" font-weight="500" fill="#192441" text-anchor="middle" letter-spacing="0">30</text>
+<text x="339.0" y="446" font-size="15" font-weight="500" fill="#192441" text-anchor="middle" letter-spacing="0">31</text>
+</g>
+<rect x="27" y="465" width="336" height="1" rx="0" fill="#e9ecf3" />
+<g transform="translate(43.0 478.0) scale(0.6666666666666666)" fill="none" stroke="#65728d" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m5 3 15 10-7 1-4 6zM14 15l5 6"/></g>
+<text x="66" y="491" font-size="12" font-weight="400" fill="#65728d" text-anchor="start" letter-spacing="0">拖动日期可跨周连选</text>
+<text x="347" y="491" font-size="12" font-weight="400" fill="#65728d" text-anchor="end" letter-spacing="0">首尾均计入</text>
+</g>
+<g id="summary">
+<rect x="16" y="522" width="358" height="306" rx="16" fill="#ffffff" filter="url(#shadow)"/>
+<rect x="16.5" y="522.5" width="357" height="305" rx="15.5" fill="none" stroke="#dfe4ef"/>
+<clipPath id="round"><rect x="17" y="523" width="356" height="304" rx="15"/></clipPath>
+<rect x="17" y="523" width="356" height="105" rx="0" fill="#e3e7ff" clip-path="url(#round)"/>
+<svg x="250" y="525" width="112" height="98" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 172 150" fill="none">
+ <g id="orbit">
+  <circle cx="91" cy="78" r="60" fill="#cbd2ff"/>
+  <ellipse cx="90" cy="84" rx="86" ry="27" transform="rotate(-31 90 84)" stroke="#fff" stroke-width="1.4" stroke-dasharray="3 4"/>
+  <path d="M135 14q0 11-10 11 10 0 10 11 0-11 10-11-10 0-10-11ZM26 79q0 8-8 8 8 0 8 8 0-8 8-8-8 0-8-8Z" fill="white"/>
+  <path d="M32 31v12m-6-6h12m111 63v16m-8-8h16" stroke="#5865fa" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="113" cy="127" r="3" fill="#ff965a"/><circle cx="43" cy="114" r="2" fill="#404fee"/>
+ </g>
+ <g id="slate" transform="rotate(-11 90 85)" stroke="#202b57" stroke-width="2.6" stroke-linejoin="round">
+  <path fill="#233065" d="M47 63h95v55q0 6-6 6H53q-6 0-6-6z"/>
+  <path fill="#5363ff" d="M43 60h95v54q0 6-6 6H49q-6 0-6-6z"/>
+  <path d="M52 85h76m-76 16h76m-48 1v10m20-10v10" stroke="#cfd4ff" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M54 93h28m7 0h14" stroke="white" stroke-width="3" stroke-linecap="round"/>
+  <path fill="#202b57" d="M43 60h95v15H43z"/>
+  <path fill="#fff" stroke="none" d="M50 61h13l-9 13H44zm25 0h13l-9 13H66zm25 0h13l-9 13H91zm25 0h12l-8 13h-13z"/>
+  <g transform="rotate(-17 45 60)">
+   <rect x="43" y="45" width="95" height="15" rx="2" fill="#202b57"/>
+   <path stroke="none" fill="#fff" d="M45 46h12l9 13H53zm24 0h13l9 13H78zm25 0h13l9 13h-13zm25 0h13l5 7v6h-9z"/>
+  </g>
+  <path fill="#ffae66" d="M41 49h9l14 21v6H41z"/>
+  <circle cx="48" cy="55" r="2.2" fill="#202b57" stroke="none"/><circle cx="48" cy="69" r="2.2" fill="#202b57" stroke="none"/>
+ </g>
+ <g id="spark" stroke="#202b57" stroke-width="2.4" stroke-linecap="round"><path d="m125 43 7-6m1 11 10-2m-19-12 2-6"/></g>
+</svg>
+
+<text x="36" y="576" font-size="36" font-weight="800" fill="#2e3bc7" text-anchor="start" letter-spacing="0">3</text>
+<text x="63" y="575" font-size="16" font-weight="650" fill="#2e3bc7" text-anchor="start" letter-spacing="0">天</text>
+<text x="127" y="570" font-size="13" font-weight="550" fill="#43506c" text-anchor="start" letter-spacing="0">排期摘要</text>
+<text x="36" y="608" font-size="15" font-weight="700" fill="#192441" text-anchor="start" letter-spacing="0">05.01</text>
+<text x="81" y="607" font-size="12" font-weight="500" fill="#43506c" text-anchor="start" letter-spacing="0">周五</text>
+<text x="152" y="608" font-size="15" font-weight="700" fill="#192441" text-anchor="start" letter-spacing="0">05.03</text>
+<text x="197" y="607" font-size="12" font-weight="500" fill="#43506c" text-anchor="start" letter-spacing="0">周日</text>
+<g transform="translate(121.0 593.0) scale(0.75)" fill="none" stroke="#404fee" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12h20m-6-6 6 6-6 6"/></g>
+</g>
+<g id="timeline">
+<rect x="39" y="642" width="6" height="15" rx="3" fill="#404fee" />
+<text x="42" y="676" font-size="11" font-weight="500" fill="#65728d" text-anchor="middle" letter-spacing="0">01</text>
+<rect x="49" y="642" width="6" height="15" rx="3" fill="#404fee" />
+<rect x="59" y="642" width="6" height="15" rx="3" fill="#404fee" />
+<rect x="69" y="642" width="6" height="15" rx="3" fill="#e3e8f2" />
+<rect x="79" y="642" width="6" height="15" rx="3" fill="#e3e8f2" />
+<rect x="89" y="642" width="6" height="15" rx="3" fill="#e3e8f2" />
+<rect x="99" y="642" width="6" height="15" rx="3" fill="#e3e8f2" />
+<rect x="109" y="642" width="6" height="15" rx="3" fill="#e3e8f2" />
+<text x="112" y="676" font-size="11" font-weight="500" fill="#65728d" text-anchor="middle" letter-spacing="0">08</text>
+<rect x="119" y="642" width="6" height="15" rx="3" fill="#e3e8f2" />
+<rect x="129" y="642" width="6" height="15" rx="3" fill="#e3e8f2" />
+<rect x="139" y="642" width="6" height="15" rx="3" fill="#e3e8f2" />
+<rect x="149" y="642" width="6" height="15" rx="3" fill="#e3e8f2" />
+<rect x="159" y="642" width="6" height="15" rx="3" fill="#e3e8f2" />
+<rect x="169" y="642" width="6" height="15" rx="3" fill="#e3e8f2" />
+<rect x="179" y="642" width="6" height="15" rx="3" fill="#e3e8f2" />
+<text x="182" y="676" font-size="11" font-weight="500" fill="#65728d" text-anchor="middle" letter-spacing="0">15</text>
+<rect x="189" y="642" width="6" height="15" rx="3" fill="#e3e8f2" />
+<rect x="199" y="642" width="6" height="15" rx="3" fill="#e3e8f2" />
+<rect x="209" y="642" width="6" height="15" rx="3" fill="#e3e8f2" />
+<rect x="219" y="642" width="6" height="15" rx="3" fill="#e3e8f2" />
+<rect x="229" y="642" width="6" height="15" rx="3" fill="#e3e8f2" />
+<rect x="239" y="642" width="6" height="15" rx="3" fill="#e3e8f2" />
+<rect x="249" y="642" width="6" height="15" rx="3" fill="#e3e8f2" />
+<text x="252" y="676" font-size="11" font-weight="500" fill="#65728d" text-anchor="middle" letter-spacing="0">22</text>
+<rect x="259" y="642" width="6" height="15" rx="3" fill="#e3e8f2" />
+<rect x="269" y="642" width="6" height="15" rx="3" fill="#e3e8f2" />
+<rect x="279" y="642" width="6" height="15" rx="3" fill="#e3e8f2" />
+<rect x="289" y="642" width="6" height="15" rx="3" fill="#e3e8f2" />
+<rect x="299" y="642" width="6" height="15" rx="3" fill="#e3e8f2" />
+<rect x="309" y="642" width="6" height="15" rx="3" fill="#e3e8f2" />
+<rect x="319" y="642" width="6" height="15" rx="3" fill="#e3e8f2" />
+<rect x="329" y="642" width="6" height="15" rx="3" fill="#e3e8f2" />
+<rect x="339" y="642" width="6" height="15" rx="3" fill="#e3e8f2" />
+<text x="342" y="676" font-size="11" font-weight="500" fill="#65728d" text-anchor="middle" letter-spacing="0">31</text>
+</g>
+<g id="editor">
+<text x="36" y="706" font-size="14" font-weight="600" fill="#192441" text-anchor="start" letter-spacing="0">选区天数</text>
+<text x="354" y="705" font-size="13" font-weight="450" fill="#65728d" text-anchor="end" letter-spacing="0">1 – 31 天</text>
+<rect x="36" y="720.0" width="200" height="40" rx="10" fill="#ffffff" />
+<rect x="36.5" y="720.5" width="199" height="39" rx="9.5" fill="none" stroke="#ccd4e4"/>
+<g transform="translate(50.0 731.0) scale(0.75)" fill="none" stroke="#43506c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/></g>
+<rect x="81" y="730" width="1" height="20" rx="0" fill="#dfe4ef" />
+<g transform="translate(204.0 731.0) scale(0.75)" fill="none" stroke="#43506c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5v14"/></g>
+<rect x="190" y="730" width="1" height="20" rx="0" fill="#dfe4ef" />
+<text x="136.0" y="747" font-size="17" font-weight="650" fill="#192441" text-anchor="middle" letter-spacing="0">3</text>
+<rect x="248" y="720.0" width="106" height="40" rx="10" fill="#404fee" />
+<text x="301.0" y="746" font-size="15" font-weight="600" fill="#ffffff" text-anchor="middle" letter-spacing="0">应用</text>
+<rect x="36" y="782.0" width="318" height="36" rx="10" fill="#f0f2ff" />
+<g transform="translate(50.0 791.0) scale(0.75)" fill="none" stroke="#404fee" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="6" rx="2"/><rect x="3" y="14" width="18" height="6" rx="2"/></g>
+<text x="76" y="805" font-size="13" font-weight="500" fill="#43506c" text-anchor="start" letter-spacing="0">高亮覆盖周行数</text>
+<text x="308" y="808" font-size="18" font-weight="750" fill="#2e3bc7" text-anchor="middle" letter-spacing="0">1</text>
+<text x="330" y="806" font-size="14" font-weight="550" fill="#2e3bc7" text-anchor="middle" letter-spacing="0">行</text>
+</g>
+<g id="measure">
+<rect x="16" y="146" width="358" height="362" rx="0" fill="none" stroke="#c62560" stroke-dasharray="4 2"/>
+<rect x="16" y="146" width="148" height="20" rx="0" fill="#c62560" />
+<text x="20" y="161" font-size="12" font-weight="500" fill="#ffffff" text-anchor="start" letter-spacing="0">(16,146)  358 × 362</text>
+<rect x="27" y="246.5" width="336" height="215" rx="0" fill="none" stroke="#c62560" stroke-dasharray="4 2"/>
+<rect x="27" y="246.5" width="148" height="20" rx="0" fill="#c62560" />
+<text x="31" y="261.5" font-size="12" font-weight="500" fill="#ffffff" text-anchor="start" letter-spacing="0">(27,246.5)  336 × 215</text>
+<rect x="16" y="522" width="358" height="306" rx="0" fill="none" stroke="#c62560" stroke-dasharray="4 2"/>
+<rect x="16" y="522" width="148" height="20" rx="0" fill="#c62560" />
+<text x="20" y="537" font-size="12" font-weight="500" fill="#ffffff" text-anchor="start" letter-spacing="0">(16,522)  358 × 306</text>
+<rect x="36" y="720" width="200" height="40" rx="0" fill="none" stroke="#c62560" stroke-dasharray="4 2"/>
+<rect x="36" y="720" width="148" height="20" rx="0" fill="#c62560" />
+<text x="40" y="735" font-size="12" font-weight="500" fill="#ffffff" text-anchor="start" letter-spacing="0">(36,720)  200 × 40</text>
+</g>
+</svg>

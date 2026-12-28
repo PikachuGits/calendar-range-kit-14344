@@ -1,0 +1,185 @@
+{
+  "mode": "fault",
+  "engine": "Node 22.22.3 · Chromium 160.0.8195.19 · DPR 1 · 100% · zh-CN · darwin arm64",
+  "error": "wide-done 连续第 2 步 应用 11 天 · 原始高亮覆盖周行数 期望 3 实测 1 → 否",
+  "rows": [
+    {
+      "id": "wide-default",
+      "op": "连续第 1 步 首次打开 · 原始高亮覆盖周行数",
+      "expected": 1,
+      "actual": 1,
+      "result": "是",
+      "shot": "shots/wide-default.png"
+    },
+    {
+      "id": "wide-default",
+      "op": "连续第 1 步 首次打开 · 原始起止、天数与预览",
+      "expected": [
+        1,
+        3,
+        3,
+        false
+      ],
+      "actual": [
+        1,
+        3,
+        3,
+        false
+      ],
+      "result": "是",
+      "shot": "shots/wide-default.png"
+    },
+    {
+      "id": "wide-default",
+      "op": "连续第 1 步 首次打开 · 画面高亮行数",
+      "expected": 1,
+      "actual": 1,
+      "result": "是",
+      "shot": "shots/wide-default.png"
+    },
+    {
+      "id": "wide-default",
+      "op": "连续第 1 步 首次打开 · 逐日填色",
+      "expected": [
+        1,
+        2,
+        3
+      ],
+      "actual": [
+        1,
+        2,
+        3
+      ],
+      "result": "是",
+      "shot": "shots/wide-default.png"
+    },
+    {
+      "id": "wide-default",
+      "op": "连续第 1 步 首次打开 · 逐条排期线",
+      "expected": [
+        1,
+        2,
+        3
+      ],
+      "actual": [
+        1,
+        2,
+        3
+      ],
+      "result": "是",
+      "shot": "shots/wide-default.png"
+    },
+    {
+      "id": "wide-default",
+      "op": "连续第 1 步 首次打开 · 日期选中、端点",
+      "expected": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "actual": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "result": "是",
+      "shot": "shots/wide-default.png"
+    },
+    {
+      "id": "wide-default",
+      "op": "连续第 1 步 首次打开 · 可见行数",
+      "expected": 1,
+      "actual": 1,
+      "result": "是",
+      "shot": "shots/wide-default.png"
+    },
+    {
+      "id": "wide-default",
+      "op": "连续第 1 步 首次打开 · 摘要、日期、草稿",
+      "expected": [
+        3,
+        [
+          "2026-05-01",
+          "2026-05-03"
+        ],
+        "3"
+      ],
+      "actual": [
+        3,
+        [
+          "2026-05-01",
+          "2026-05-03"
+        ],
+        "3"
+      ],
+      "result": "是",
+      "shot": "shots/wide-default.png"
+    },
+    {
+      "id": "wide-default",
+      "op": "连续第 1 步 首次打开 · 可见日期和星期",
+      "expected": [
+        "05.01周五",
+        "05.03周日"
+      ],
+      "actual": [
+        "05.01周五",
+        "05.03周日"
+      ],
+      "result": "是",
+      "shot": "shots/wide-default.png"
+    },
+    {
+      "id": "wide-default",
+      "op": "连续第 1 步 首次打开 · 错误状态与字段",
+      "expected": false,
+      "actual": false,
+      "result": "是",
+      "shot": "shots/wide-default.png"
+    },
+    {
+      "id": "wide-default",
+      "op": "连续第 1 步 首次打开 · 无溢出或重叠 / 播报 / 唯一 Tab 入口",
+      "expected": [
+        false,
+        true,
+        true,
+        1
+      ],
+      "actual": [
+        false,
+        true,
+        true,
+        1
+      ],
+      "result": "是",
+      "shot": "shots/wide-default.png"
+    },
+    {
+      "id": "wide-done",
+      "op": "连续第 2 步 应用 11 天 · 原始高亮覆盖周行数",
+      "expected": 3,
+      "actual": 1,
+      "result": "否",
+      "shot": "shots/wide-done.png"
+    }
+  ],
+  "files": {
+    "shots/wide-default.png": "67701868f63eff6365da42cb6f22b511cc50b239efbc4184f56b9b225c0dacb4",
+    "shots/wide-done.png": "3ff375346114c90f6d31851813f220ac0dbb66cede8198c7027c64f55766a763",
+    "index.md": "5fe8fff4194168e5678e96c211f7a69058e037f80c0068107df9257c4dc8ccbc",
+    "pixels.json": "a7d61815f5dd2da8710b88f013551f64834d2d0348a8079facdf22bdbc650693"
+  }
+}

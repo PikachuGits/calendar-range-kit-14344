@@ -1,0 +1,1262 @@
+{
+  "shot": "shots/wide-default.png",
+  "heatPath": "heat/wide-default.png",
+  "metrics": {
+    "pixels": 1152000,
+    "changed": 3985,
+    "textAA": 3590,
+    "textOther": 0,
+    "other": 395,
+    "meanMaxChannel": 0.14643,
+    "peak": 230,
+    "flatCount": 9346,
+    "flatMax": 0,
+    "focusOK": true
+  },
+  "svg": {
+    "pixels": 1152000,
+    "changed": 0,
+    "textAA": 0,
+    "textOther": 0,
+    "other": 0,
+    "meanMaxChannel": 0,
+    "peak": 0,
+    "flatCount": 9346,
+    "flatMax": 0,
+    "focusOK": true
+  },
+  "anchors": [
+    {
+      "key": "header",
+      "expected": [
+        0,
+        0,
+        1280,
+        76
+      ],
+      "actual": [
+        0,
+        0,
+        1280,
+        76
+      ],
+      "delta": 0
+    },
+    {
+      "key": ".brand img",
+      "expected": [
+        100,
+        19,
+        38,
+        38
+      ],
+      "actual": [
+        100,
+        19,
+        38,
+        38
+      ],
+      "delta": 0
+    },
+    {
+      "key": ".toolbar h2",
+      "expected": [
+        100,
+        106,
+        196,
+        48
+      ],
+      "actual": [
+        100,
+        106,
+        196,
+        48
+      ],
+      "delta": 0
+    },
+    {
+      "key": ".reset",
+      "expected": [
+        950,
+        123,
+        96,
+        46
+      ],
+      "actual": [
+        950,
+        123,
+        96,
+        46
+      ],
+      "delta": 0
+    },
+    {
+      "key": ".copy",
+      "expected": [
+        1058,
+        123,
+        122,
+        46
+      ],
+      "actual": [
+        1058,
+        123,
+        122,
+        46
+      ],
+      "delta": 0
+    },
+    {
+      "key": ".calendar",
+      "expected": [
+        100,
+        218,
+        692,
+        558
+      ],
+      "actual": [
+        100,
+        218,
+        692,
+        558
+      ],
+      "delta": 0
+    },
+    {
+      "key": ".cal-title .icon",
+      "expected": [
+        131,
+        250,
+        26,
+        26
+      ],
+      "actual": [
+        131,
+        250,
+        26,
+        26
+      ],
+      "delta": 0
+    },
+    {
+      "key": ".weekdays",
+      "expected": [
+        131,
+        308,
+        630,
+        45
+      ],
+      "actual": [
+        131,
+        308,
+        630,
+        45
+      ],
+      "delta": 0
+    },
+    {
+      "key": ".dates",
+      "expected": [
+        131,
+        359,
+        630,
+        350
+      ],
+      "actual": [
+        131,
+        359,
+        630,
+        350
+      ],
+      "delta": 0
+    },
+    {
+      "key": ".summary",
+      "expected": [
+        816,
+        218,
+        364,
+        558
+      ],
+      "actual": [
+        816,
+        218,
+        364,
+        558
+      ],
+      "delta": 0
+    },
+    {
+      "key": ".cover",
+      "expected": [
+        817,
+        219,
+        362,
+        193
+      ],
+      "actual": [
+        817,
+        219,
+        362,
+        193
+      ],
+      "delta": 0
+    },
+    {
+      "key": ".cover img",
+      "expected": [
+        1000,
+        226,
+        164,
+        150
+      ],
+      "actual": [
+        1000,
+        226,
+        164,
+        150
+      ],
+      "delta": 0
+    },
+    {
+      "key": ".stepper",
+      "expected": [
+        844,
+        618,
+        192,
+        48
+      ],
+      "actual": [
+        844,
+        618,
+        192,
+        48
+      ],
+      "delta": 0
+    },
+    {
+      "key": ".controls .primary",
+      "expected": [
+        1048,
+        618,
+        104,
+        48
+      ],
+      "actual": [
+        1048,
+        618,
+        104,
+        48
+      ],
+      "delta": 0
+    },
+    {
+      "key": ".metric",
+      "expected": [
+        844,
+        701,
+        308,
+        50
+      ],
+      "actual": [
+        844,
+        701,
+        308,
+        50
+      ],
+      "delta": 0
+    },
+    {
+      "key": "[data-day=\"1\"] .face",
+      "expected": [
+        510,
+        368,
+        52,
+        52
+      ],
+      "actual": [
+        510,
+        368,
+        52,
+        52
+      ],
+      "delta": 0
+    },
+    {
+      "key": "[data-day=\"2\"] .face",
+      "expected": [
+        600,
+        368,
+        52,
+        52
+      ],
+      "actual": [
+        600,
+        368,
+        52,
+        52
+      ],
+      "delta": 0
+    },
+    {
+      "key": "[data-day=\"3\"] .face",
+      "expected": [
+        690,
+        368,
+        52,
+        52
+      ],
+      "actual": [
+        690,
+        368,
+        52,
+        52
+      ],
+      "delta": 0
+    },
+    {
+      "key": "[data-day=\"4\"] .face",
+      "expected": [
+        150,
+        438,
+        52,
+        52
+      ],
+      "actual": [
+        150,
+        438,
+        52,
+        52
+      ],
+      "delta": 0
+    },
+    {
+      "key": "[data-day=\"5\"] .face",
+      "expected": [
+        240,
+        438,
+        52,
+        52
+      ],
+      "actual": [
+        240,
+        438,
+        52,
+        52
+      ],
+      "delta": 0
+    },
+    {
+      "key": "[data-day=\"6\"] .face",
+      "expected": [
+        330,
+        438,
+        52,
+        52
+      ],
+      "actual": [
+        330,
+        438,
+        52,
+        52
+      ],
+      "delta": 0
+    },
+    {
+      "key": "[data-day=\"7\"] .face",
+      "expected": [
+        420,
+        438,
+        52,
+        52
+      ],
+      "actual": [
+        420,
+        438,
+        52,
+        52
+      ],
+      "delta": 0
+    },
+    {
+      "key": "[data-day=\"8\"] .face",
+      "expected": [
+        510,
+        438,
+        52,
+        52
+      ],
+      "actual": [
+        510,
+        438,
+        52,
+        52
+      ],
+      "delta": 0
+    },
+    {
+      "key": "[data-day=\"9\"] .face",
+      "expected": [
+        600,
+        438,
+        52,
+        52
+      ],
+      "actual": [
+        600,
+        438,
+        52,
+        52
+      ],
+      "delta": 0
+    },
+    {
+      "key": "[data-day=\"10\"] .face",
+      "expected": [
+        690,
+        438,
+        52,
+        52
+      ],
+      "actual": [
+        690,
+        438,
+        52,
+        52
+      ],
+      "delta": 0
+    },
+    {
+      "key": "[data-day=\"11\"] .face",
+      "expected": [
+        150,
+        508,
+        52,
+        52
+      ],
+      "actual": [
+        150,
+        508,
+        52,
+        52
+      ],
+      "delta": 0
+    },
+    {
+      "key": "[data-day=\"12\"] .face",
+      "expected": [
+        240,
+        508,
+        52,
+        52
+      ],
+      "actual": [
+        240,
+        508,
+        52,
+        52
+      ],
+      "delta": 0
+    },
+    {
+      "key": "[data-day=\"13\"] .face",
+      "expected": [
+        330,
+        508,
+        52,
+        52
+      ],
+      "actual": [
+        330,
+        508,
+        52,
+        52
+      ],
+      "delta": 0
+    },
+    {
+      "key": "[data-day=\"14\"] .face",
+      "expected": [
+        420,
+        508,
+        52,
+        52
+      ],
+      "actual": [
+        420,
+        508,
+        52,
+        52
+      ],
+      "delta": 0
+    },
+    {
+      "key": "[data-day=\"15\"] .face",
+      "expected": [
+        510,
+        508,
+        52,
+        52
+      ],
+      "actual": [
+        510,
+        508,
+        52,
+        52
+      ],
+      "delta": 0
+    },
+    {
+      "key": "[data-day=\"16\"] .face",
+      "expected": [
+        600,
+        508,
+        52,
+        52
+      ],
+      "actual": [
+        600,
+        508,
+        52,
+        52
+      ],
+      "delta": 0
+    },
+    {
+      "key": "[data-day=\"17\"] .face",
+      "expected": [
+        690,
+        508,
+        52,
+        52
+      ],
+      "actual": [
+        690,
+        508,
+        52,
+        52
+      ],
+      "delta": 0
+    },
+    {
+      "key": "[data-day=\"18\"] .face",
+      "expected": [
+        150,
+        578,
+        52,
+        52
+      ],
+      "actual": [
+        150,
+        578,
+        52,
+        52
+      ],
+      "delta": 0
+    },
+    {
+      "key": "[data-day=\"19\"] .face",
+      "expected": [
+        240,
+        578,
+        52,
+        52
+      ],
+      "actual": [
+        240,
+        578,
+        52,
+        52
+      ],
+      "delta": 0
+    },
+    {
+      "key": "[data-day=\"20\"] .face",
+      "expected": [
+        330,
+        578,
+        52,
+        52
+      ],
+      "actual": [
+        330,
+        578,
+        52,
+        52
+      ],
+      "delta": 0
+    },
+    {
+      "key": "[data-day=\"21\"] .face",
+      "expected": [
+        420,
+        578,
+        52,
+        52
+      ],
+      "actual": [
+        420,
+        578,
+        52,
+        52
+      ],
+      "delta": 0
+    },
+    {
+      "key": "[data-day=\"22\"] .face",
+      "expected": [
+        510,
+        578,
+        52,
+        52
+      ],
+      "actual": [
+        510,
+        578,
+        52,
+        52
+      ],
+      "delta": 0
+    },
+    {
+      "key": "[data-day=\"23\"] .face",
+      "expected": [
+        600,
+        578,
+        52,
+        52
+      ],
+      "actual": [
+        600,
+        578,
+        52,
+        52
+      ],
+      "delta": 0
+    },
+    {
+      "key": "[data-day=\"24\"] .face",
+      "expected": [
+        690,
+        578,
+        52,
+        52
+      ],
+      "actual": [
+        690,
+        578,
+        52,
+        52
+      ],
+      "delta": 0
+    },
+    {
+      "key": "[data-day=\"25\"] .face",
+      "expected": [
+        150,
+        648,
+        52,
+        52
+      ],
+      "actual": [
+        150,
+        648,
+        52,
+        52
+      ],
+      "delta": 0
+    },
+    {
+      "key": "[data-day=\"26\"] .face",
+      "expected": [
+        240,
+        648,
+        52,
+        52
+      ],
+      "actual": [
+        240,
+        648,
+        52,
+        52
+      ],
+      "delta": 0
+    },
+    {
+      "key": "[data-day=\"27\"] .face",
+      "expected": [
+        330,
+        648,
+        52,
+        52
+      ],
+      "actual": [
+        330,
+        648,
+        52,
+        52
+      ],
+      "delta": 0
+    },
+    {
+      "key": "[data-day=\"28\"] .face",
+      "expected": [
+        420,
+        648,
+        52,
+        52
+      ],
+      "actual": [
+        420,
+        648,
+        52,
+        52
+      ],
+      "delta": 0
+    },
+    {
+      "key": "[data-day=\"29\"] .face",
+      "expected": [
+        510,
+        648,
+        52,
+        52
+      ],
+      "actual": [
+        510,
+        648,
+        52,
+        52
+      ],
+      "delta": 0
+    },
+    {
+      "key": "[data-day=\"30\"] .face",
+      "expected": [
+        600,
+        648,
+        52,
+        52
+      ],
+      "actual": [
+        600,
+        648,
+        52,
+        52
+      ],
+      "delta": 0
+    },
+    {
+      "key": "[data-day=\"31\"] .face",
+      "expected": [
+        690,
+        648,
+        52,
+        52
+      ],
+      "actual": [
+        690,
+        648,
+        52,
+        52
+      ],
+      "delta": 0
+    },
+    {
+      "key": ".bars span:nth-child(1)",
+      "expected": [
+        845,
+        479,
+        6,
+        24
+      ],
+      "actual": [
+        845,
+        479,
+        6,
+        24
+      ],
+      "delta": 0
+    },
+    {
+      "key": ".bars span:nth-child(2)",
+      "expected": [
+        855,
+        479,
+        6,
+        24
+      ],
+      "actual": [
+        855,
+        479,
+        6,
+        24
+      ],
+      "delta": 0
+    },
+    {
+      "key": ".bars span:nth-child(3)",
+      "expected": [
+        865,
+        479,
+        6,
+        24
+      ],
+      "actual": [
+        865,
+        479,
+        6,
+        24
+      ],
+      "delta": 0
+    },
+    {
+      "key": ".bars span:nth-child(4)",
+      "expected": [
+        875,
+        479,
+        6,
+        24
+      ],
+      "actual": [
+        875,
+        479,
+        6,
+        24
+      ],
+      "delta": 0
+    },
+    {
+      "key": ".bars span:nth-child(5)",
+      "expected": [
+        885,
+        479,
+        6,
+        24
+      ],
+      "actual": [
+        885,
+        479,
+        6,
+        24
+      ],
+      "delta": 0
+    },
+    {
+      "key": ".bars span:nth-child(6)",
+      "expected": [
+        895,
+        479,
+        6,
+        24
+      ],
+      "actual": [
+        895,
+        479,
+        6,
+        24
+      ],
+      "delta": 0
+    },
+    {
+      "key": ".bars span:nth-child(7)",
+      "expected": [
+        905,
+        479,
+        6,
+        24
+      ],
+      "actual": [
+        905,
+        479,
+        6,
+        24
+      ],
+      "delta": 0
+    },
+    {
+      "key": ".bars span:nth-child(8)",
+      "expected": [
+        915,
+        479,
+        6,
+        24
+      ],
+      "actual": [
+        915,
+        479,
+        6,
+        24
+      ],
+      "delta": 0
+    },
+    {
+      "key": ".bars span:nth-child(9)",
+      "expected": [
+        925,
+        479,
+        6,
+        24
+      ],
+      "actual": [
+        925,
+        479,
+        6,
+        24
+      ],
+      "delta": 0
+    },
+    {
+      "key": ".bars span:nth-child(10)",
+      "expected": [
+        935,
+        479,
+        6,
+        24
+      ],
+      "actual": [
+        935,
+        479,
+        6,
+        24
+      ],
+      "delta": 0
+    },
+    {
+      "key": ".bars span:nth-child(11)",
+      "expected": [
+        945,
+        479,
+        6,
+        24
+      ],
+      "actual": [
+        945,
+        479,
+        6,
+        24
+      ],
+      "delta": 0
+    },
+    {
+      "key": ".bars span:nth-child(12)",
+      "expected": [
+        955,
+        479,
+        6,
+        24
+      ],
+      "actual": [
+        955,
+        479,
+        6,
+        24
+      ],
+      "delta": 0
+    },
+    {
+      "key": ".bars span:nth-child(13)",
+      "expected": [
+        965,
+        479,
+        6,
+        24
+      ],
+      "actual": [
+        965,
+        479,
+        6,
+        24
+      ],
+      "delta": 0
+    },
+    {
+      "key": ".bars span:nth-child(14)",
+      "expected": [
+        975,
+        479,
+        6,
+        24
+      ],
+      "actual": [
+        975,
+        479,
+        6,
+        24
+      ],
+      "delta": 0
+    },
+    {
+      "key": ".bars span:nth-child(15)",
+      "expected": [
+        985,
+        479,
+        6,
+        24
+      ],
+      "actual": [
+        985,
+        479,
+        6,
+        24
+      ],
+      "delta": 0
+    },
+    {
+      "key": ".bars span:nth-child(16)",
+      "expected": [
+        995,
+        479,
+        6,
+        24
+      ],
+      "actual": [
+        995,
+        479,
+        6,
+        24
+      ],
+      "delta": 0
+    },
+    {
+      "key": ".bars span:nth-child(17)",
+      "expected": [
+        1005,
+        479,
+        6,
+        24
+      ],
+      "actual": [
+        1005,
+        479,
+        6,
+        24
+      ],
+      "delta": 0
+    },
+    {
+      "key": ".bars span:nth-child(18)",
+      "expected": [
+        1015,
+        479,
+        6,
+        24
+      ],
+      "actual": [
+        1015,
+        479,
+        6,
+        24
+      ],
+      "delta": 0
+    },
+    {
+      "key": ".bars span:nth-child(19)",
+      "expected": [
+        1025,
+        479,
+        6,
+        24
+      ],
+      "actual": [
+        1025,
+        479,
+        6,
+        24
+      ],
+      "delta": 0
+    },
+    {
+      "key": ".bars span:nth-child(20)",
+      "expected": [
+        1035,
+        479,
+        6,
+        24
+      ],
+      "actual": [
+        1035,
+        479,
+        6,
+        24
+      ],
+      "delta": 0
+    },
+    {
+      "key": ".bars span:nth-child(21)",
+      "expected": [
+        1045,
+        479,
+        6,
+        24
+      ],
+      "actual": [
+        1045,
+        479,
+        6,
+        24
+      ],
+      "delta": 0
+    },
+    {
+      "key": ".bars span:nth-child(22)",
+      "expected": [
+        1055,
+        479,
+        6,
+        24
+      ],
+      "actual": [
+        1055,
+        479,
+        6,
+        24
+      ],
+      "delta": 0
+    },
+    {
+      "key": ".bars span:nth-child(23)",
+      "expected": [
+        1065,
+        479,
+        6,
+        24
+      ],
+      "actual": [
+        1065,
+        479,
+        6,
+        24
+      ],
+      "delta": 0
+    },
+    {
+      "key": ".bars span:nth-child(24)",
+      "expected": [
+        1075,
+        479,
+        6,
+        24
+      ],
+      "actual": [
+        1075,
+        479,
+        6,
+        24
+      ],
+      "delta": 0
+    },
+    {
+      "key": ".bars span:nth-child(25)",
+      "expected": [
+        1085,
+        479,
+        6,
+        24
+      ],
+      "actual": [
+        1085,
+        479,
+        6,
+        24
+      ],
+      "delta": 0
+    },
+    {
+      "key": ".bars span:nth-child(26)",
+      "expected": [
+        1095,
+        479,
+        6,
+        24
+      ],
+      "actual": [
+        1095,
+        479,
+        6,
+        24
+      ],
+      "delta": 0
+    },
+    {
+      "key": ".bars span:nth-child(27)",
+      "expected": [
+        1105,
+        479,
+        6,
+        24
+      ],
+      "actual": [
+        1105,
+        479,
+        6,
+        24
+      ],
+      "delta": 0
+    },
+    {
+      "key": ".bars span:nth-child(28)",
+      "expected": [
+        1115,
+        479,
+        6,
+        24
+      ],
+      "actual": [
+        1115,
+        479,
+        6,
+        24
+      ],
+      "delta": 0
+    },
+    {
+      "key": ".bars span:nth-child(29)",
+      "expected": [
+        1125,
+        479,
+        6,
+        24
+      ],
+      "actual": [
+        1125,
+        479,
+        6,
+        24
+      ],
+      "delta": 0
+    },
+    {
+      "key": ".bars span:nth-child(30)",
+      "expected": [
+        1135,
+        479,
+        6,
+        24
+      ],
+      "actual": [
+        1135,
+        479,
+        6,
+        24
+      ],
+      "delta": 0
+    },
+    {
+      "key": ".bars span:nth-child(31)",
+      "expected": [
+        1145,
+        479,
+        6,
+        24
+      ],
+      "actual": [
+        1145,
+        479,
+        6,
+        24
+      ],
+      "delta": 0
+    }
+  ]
+}
